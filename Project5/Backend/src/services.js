@@ -1,7 +1,5 @@
-// Loading test json so dont have to k
-
 import { DateTime } from "luxon";
-// USE LUXON Instead, chaining like d3 and direct comparison with reduce
+
 
 import { createRequire } from "module";
 const require = createRequire(import.meta.url);
