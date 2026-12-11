@@ -26,7 +26,7 @@ Skills learned:
   Recreated a landing page design **from scratch**, focusing on **CSS styling and layout**.
 
 - Project 5 – **Luchtmeetnet Dashboard**  
-  Fetches live data from the **Luchtmeetnet API** and displays:
+  Fetches data from the **Luchtmeetnet API** and displays:
   - Most recent values in cards  
   - A graph showing trends over the past days      
 
